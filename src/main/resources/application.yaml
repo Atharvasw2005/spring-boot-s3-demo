@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: EC2-Demo
+
+server:
+  port: ${PORT:8080}

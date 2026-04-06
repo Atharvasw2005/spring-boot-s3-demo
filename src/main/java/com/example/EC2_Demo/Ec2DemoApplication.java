@@ -1,0 +1,13 @@
+package com.example.EC2_Demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Ec2DemoApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(Ec2DemoApplication.class, args);
+	}
+
+}
